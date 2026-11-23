@@ -49,7 +49,7 @@ import AdvocacyToolkit from "./Pages/AdvocacyToolkit";
 import Livelihood from './Pages/Livelihood';
 import Resources from './Pages/Resources';
 import Amplify from './Pages/Amplify';
-import Tenders from './Pages/Tenders';
+// import Tenders from './Pages/Tenders';
 import Newsletter from "./Pages/Newsletter";
 
 const App = () => {
@@ -119,7 +119,7 @@ const App = () => {
         <Route path="/programs/civic-education" element={<CivicEducation />} />
         <Route path="/advocacy-toolkit" element={<AdvocacyToolkit />} />
         <Route path="/resources" element={<Resources />} />
-        <Route path="/tenders" element={<Tenders />}   />
+        {/* <Route path="/tenders" element={<Tenders />}   /> */}
         <Route path="/newsletter" element={<Newsletter />} />
         
 

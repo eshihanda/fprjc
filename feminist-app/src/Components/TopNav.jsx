@@ -5,7 +5,7 @@ import '../Styles/Navbar.css';
 
 const TopNav = () => {
   return (
-    <Navbar expand="lg" className="topnav shadow-sm" style={{ backgroundColor: '#f4f3f6ff' }}>
+    <Navbar expand="lg" className="topnav shadow-sm hover-navbar" style={{ backgroundColor: '#f4f3f6ff' }}>
       <Container>
         {/* Logo side */}
         <Navbar.Brand href="/" className="d-flex align-items-center brand-container">
@@ -46,7 +46,7 @@ const TopNav = () => {
               <NavDropdown.Item href="/careers">Career Opportunities</NavDropdown.Item>
               <NavDropdown.Item href="/newsletter">Quarterly Newsletter</NavDropdown.Item>
               <NavDropdown.Item href="/resources">Resources and Tools</NavDropdown.Item>
-              <NavDropdown.Item href="/tenders">Tenders</NavDropdown.Item>
+              {/* <NavDropdown.Item href="/tenders">Tenders</NavDropdown.Item> */}
 
             </NavDropdown>
             
