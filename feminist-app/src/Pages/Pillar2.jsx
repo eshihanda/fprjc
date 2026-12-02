@@ -5,7 +5,7 @@ import Footer from "../Components/Footer";
 
 
 import mentorship from "../assets/mentorship.png";
-import movement from "../assets/movement.jpg"; 
+import movement from "../assets/grassroot.png"; 
 import peace from "../assets/leadership.png";
 import civic from "../assets/eco.png"; 
 import education from "../assets/education1.png";
