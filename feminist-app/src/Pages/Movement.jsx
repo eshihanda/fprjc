@@ -5,7 +5,7 @@ import Footer from "../Components/Footer";
 import "../Styles/Movement.css"; 
 
 
-import movementImg from "../assets/movement.jpg";
+import movementImg from "../assets/grassroot.png";
 
 const Movement = () => {
   return (
@@ -19,11 +19,14 @@ const Movement = () => {
                 className="fw-bold"
                 style={{ color: "#5e1385", fontSize: "2.8rem" }}
               >
-                Movement Building
+                Grassroot Feminist Movement Building
               </h1>
 
               <p className="mt-4" style={{ fontSize: "1.2rem", lineHeight: "1.8" }}>
-                Strengthening feminist movements by building the capacity of
+                The WILD Feminists Network (Women in Leadership and Development) is a network of grassroots feminists
+                leading social justice movements in Kenya's informal settlements, uplifting and empowering 
+                marginalized groups — women, girls, the queer community and sex workers. <br /> <br />
+                As part of the WILD, FPRJC supports feminist movement building by strengthening the capacity of
                 grassroots organizations, supporting women human rights defenders,
                 and fostering solidarity through networks.
               </p>
@@ -88,11 +91,10 @@ const Movement = () => {
                 {/* WHRD */}
                 <Col md={4} className="mb-4">
                   <div className="movement-card">
-                    <h4>Women Human Rights Defenders</h4>
+                    <h4>Leadership and Development</h4>
                     <p>
-                      Working with and supporting women health rights defenders
-                      by strengthening their advocacy capacity, safety, and
-                      visibility in advancing gender justice.
+                    Mentorship and development to grow members as leaders, 
+                    identifying and amplifying trailblazer feminists.
                     </p>
                   </div>
                 </Col>
@@ -100,11 +102,11 @@ const Movement = () => {
                 {/* NETWORK */}
                 <Col md={4} className="mb-4">
                   <div className="movement-card">
-                    <h4>Wild Feminist Network</h4>
+                    <h4>Trauma Healing and Mental Wellness</h4>
                     <p>
-                      Building and nurturing feminist networks that foster
-                      solidarity, collaboration, and collective action across
-                      communities and movements.
+                    An annual healing retreat, monthly well-being and solidarity check-ins, 
+                    women's circles on different thematic issues each month, 
+                    and partner-supported individual therapy.
                     </p>
                   </div>
                 </Col>
